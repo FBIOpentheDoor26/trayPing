@@ -10,7 +10,9 @@ Windows 10/11 x64 任务栏延迟监测工具。最多显示三个目标，支�
 
 ## 截图
 
-![TrayPing 设置窗口，延迟为演示数据](docs/screenshots/settings.jpg)
+![TrayPing 在任务栏纵向显示三个目标](docs/screenshots/taskbar.png)
+
+![TrayPing 设置窗口](docs/screenshots/settings.png)
 
 ## 构建
 
